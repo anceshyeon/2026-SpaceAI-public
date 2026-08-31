@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated conference paper."
+title: "SpaceAI: Cislunar Debris Final-Region Prediction"
+type: software
+authors:
+  - family-names: Cho
+    given-names: Sanghyeon
+year: 2026
+repository-code: "REPLACE_WITH_GITHUB_REPOSITORY_URL"
+preferred-citation:
+  type: conference-paper
+  title: "AI-Assisted Graph-Based Prediction of Debris Distribution from Periodic-Orbit Fragmentation in the Cislunar Region"
+  authors:
+    - family-names: Anderson
+      given-names: Annika
+    - family-names: Cho
+      given-names: Sanghyeon
+    - family-names: Jo
+      given-names: Seur Gi
+    - family-names: Cho
+      given-names: Hancheol
+    - family-names: Canales
+      given-names: David
+  year: 2026

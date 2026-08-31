@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated training artifacts
+ml_runs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Private source code and data
+matlab/
+ml_data/
+data.mat
+FT.mat
+dro_trajectory_output/
+
+# Generated tabular predictions
+*_predictions/
+*_figures/
+*predictions_all.csv
+*predicted_labels_only*.csv
+*accuracy_by_k.csv
+
+# MATLAB generated artifacts
+dro_trajectory_output/
+visualization_output/
+ftle_figures_matlab/
+DRO_breakup_symbol_4D.mat
+*.fig
+
+# Generated media (the selected examples are already tracked separately)
+*.avi
+*.gif
+*.mp4
+!examples/*.mp4
+
+# Local logs and temporary files
+*.log
+*.tmp
+~$*
